@@ -1,4 +1,4 @@
-# Vision Simulator © 2025 [Your Name]
+# Vision Simulator © 2025 [Mufaddal Jawadwala]
 
 This project is released under the **MIT License**.  
 You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this project **as long as the original copyright notice and this permission notice are included**.
@@ -32,5 +32,5 @@ See the full text of the license here: [MIT License](https://opensource.org/lice
 
 ## Contact
 
-Email: [youremail@example.com]  
+Email: [send2msj@gmail.com]  
 "# vision-simulator" 
